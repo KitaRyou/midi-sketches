@@ -1,2 +1,2 @@
 # midi-sketches
-Just some MIDI files made with my AI buddy
+Some random MIDI melodies my AI buddy wrote for me. Hope somebody may like them either.
